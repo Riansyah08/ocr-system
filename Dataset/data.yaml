@@ -1,0 +1,7 @@
+# Paths to datasets
+train: D:/Python/Python310/Alpabit/OCR/Recepit Dataset/train/images
+val: D:/Python/Python310/Alpabit/OCR/Recepit Dataset/val/images
+
+# Classes
+nc: 1
+names: ["text"]
